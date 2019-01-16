@@ -1,5 +1,3 @@
-## Integrating the MorphL data science project with Cassandra
-
 ### Assumptions
 
 In the following, we assume that the reader is using an OS environment where Python 3 and its corresponding `pip` helper tool are working correctly and without throwing errors.
